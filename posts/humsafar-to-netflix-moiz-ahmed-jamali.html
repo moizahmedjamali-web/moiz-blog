@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>From Humsafar to Netflix: How Far Has Pakistani Entertainment Come? | Moiz Ahmed Jamali</title>
+<meta name="author" content="Moiz Ahmed Jamali">
+<meta name="copyright" content="© 2026 Moiz Ahmed Jamali. All rights reserved.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7F6; --surface:#FFFFFF; --ink:#12202A; --muted:#506370;
+  --jade:#177A62; --saffron:#C77A0A; --rose:#C23B4A; --line:#D6DEDB;
+  --hero-a:#0F1B24; --hero-b:#14463A; --hero-ink:#F5F7F6;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C151C; --surface:#13222C; --ink:#E9F0EE; --muted:#9DB0B8;
+    --jade:#4FCBA6; --saffron:#F2A93B; --rose:#F0707D; --line:#243844;
+    --hero-a:#070E13; --hero-b:#0F3A30; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C151C; --surface:#13222C; --ink:#E9F0EE; --muted:#9DB0B8;
+  --jade:#4FCBA6; --saffron:#F2A93B; --rose:#F0707D; --line:#243844;
+  --hero-a:#070E13; --hero-b:#0F3A30; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.75 var(--sans)}
+img,svg{max-width:100%}
+a{color:var(--jade)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;background:linear-gradient(90deg,var(--jade),var(--saffron),var(--rose));z-index:20}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero-a);z-index:10}
+
+/* hero */
+.hero{background:radial-gradient(1100px 500px at 85% -10%,var(--hero-b),transparent 60%),var(--hero-a);color:var(--hero-ink);padding:72px 22px 0;text-align:center;overflow:hidden}
+.hero .inner{max-width:900px;margin:0 auto}
+.years{display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,28px);font-family:var(--serif);font-weight:800;font-size:clamp(54px,15vw,150px);line-height:1;letter-spacing:-.03em}
+.years .y1{color:#F2A93B}
+.years .y2{color:#F0707D}
+.years .arr{font-size:.4em;color:#9DB0B8;font-weight:500}
+h1{font-family:var(--serif);font-weight:800;font-size:clamp(28px,5.4vw,52px);line-height:1.12;margin:26px auto 14px;max-width:18em;letter-spacing:-.01em}
+.deck{max-width:34em;margin:0 auto 28px;color:#BFD0D3;font-size:1.08rem}
+.byline{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 20px 8px 8px;margin-bottom:46px;text-align:left}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#F2A93B,#F0707D);display:grid;place-items:center;font:800 17px var(--serif);color:#12202A}
+.byline b{display:block;font-size:1rem;line-height:1.2}
+.byline small{color:#9DB0B8;font-size:.82rem}
+.film{height:34px;background:#05090c;position:relative;margin:0 -22px}
+.film::before,.film::after{content:"";position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,transparent 0 10px,#2b3a43 10px 24px,transparent 24px 34px)}
+.film::before{top:4px}.film::after{bottom:4px}
+.film.dv{background:var(--hero-a);margin:44px 0}
+
+main{max-width:720px;margin:0 auto;padding:56px 22px 20px}
+h2{font-family:var(--serif);font-weight:800;font-size:clamp(26px,4.6vw,38px);line-height:1.15;margin:64px 0 18px;letter-spacing:-.01em}
+h2 .em{font-style:italic;font-weight:500;color:var(--saffron)}
+p{margin:0 0 1.15em}
+.lead::first-letter{font-family:var(--serif);font-weight:800;font-size:4.6em;float:left;line-height:.8;padding:8px 12px 0 0;color:var(--rose)}
+.pull{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,3.6vw,30px);line-height:1.35;margin:44px 0;padding:6px 0 6px 24px;border-left:5px solid var(--saffron)}
+
+/* timeline */
+.tl{list-style:none;margin:34px 0;padding:0 0 0 30px;border-left:3px dashed var(--line)}
+.tl li{position:relative;margin:0 0 30px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.tl li::before{content:"";position:absolute;left:-41px;top:22px;width:17px;height:17px;border-radius:50%;background:var(--c,var(--jade));border:4px solid var(--bg)}
+.tl .yr{font-family:var(--serif);font-weight:800;font-size:1.7rem;color:var(--c,var(--jade));line-height:1.1}
+.tl p{margin:6px 0 0;font-size:1rem;color:var(--muted);line-height:1.6}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:30px 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat .n{font-family:var(--serif);font-weight:800;font-size:2.5rem;line-height:1;color:var(--c)}
+.stat p{margin:8px 0 0;font-size:.95rem;color:var(--muted);line-height:1.5}
+
+/* then vs now */
+.vs{overflow-x:auto;margin:30px 0;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.98rem;line-height:1.5}
+th,td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--serif);font-size:1.15rem}
+th.a{color:var(--saffron)}th.b{color:var(--rose)}
+td:first-child{font-weight:700;color:var(--muted);width:24%}
+
+.thread{display:grid;gap:14px;margin:28px 0}
+.thread div{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;padding:16px 20px}
+.thread b{font-family:var(--serif);font-size:1.15rem;color:var(--c)}
+.thread p{margin:4px 0 0;font-size:1rem;color:var(--muted);line-height:1.6}
+
+.note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:28px 0}
+.sources{font-size:.92rem;color:var(--muted);line-height:1.7}
+.sources a{color:var(--muted)}
+footer{background:var(--hero-a);color:#BFD0D3;text-align:center;padding:40px 22px calc(40px + env(safe-area-inset-bottom,0px));font-size:.95rem;line-height:1.7}
+footer strong{color:#F5F7F6;font-family:var(--serif);font-size:1.2rem}
+.hero .years{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero .years{animation:none}html{scroll-behavior:auto}}
+@media (max-width:520px){body{font-size:17px}.tl{padding-left:24px}.tl li::before{left:-35px}}
+.top{display:flex;justify-content:space-between;gap:16px;max-width:900px;margin:-36px auto 30px;font-size:.95rem}.top a{color:#BFD0D3;text-decoration:none;font-weight:700}.top a:hover{color:#F2A93B}
+</style>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+
+<header class="hero">
+  <nav class="top"><a href="/">&#8592; Moiz’s Blog</a><span><a href="/">Posts</a> &nbsp; <a href="/about">About</a></span></nav>
+  <div class="inner">
+    <div class="years" aria-hidden="true"><span class="y1">2011</span><span class="arr">&#10230;</span><span class="y2">2026</span></div>
+    <h1>From <em>Humsafar</em> to Netflix: How Far Has Pakistani Entertainment Come?</h1>
+    <p class="deck">One love story filled living rooms across a nation. Fifteen years later, another one is playing on screens around the world, and some of the same names are behind both.</p>
+    <div class="byline"><span class="avatar" aria-hidden="true">M</span><span><b>Moiz Ahmed Jamali</b><small>Solo blog · December 2026</small></span></div>
+  </div>
+  <div class="film" aria-hidden="true"></div>
+</header>
+
+<main>
+<p class="lead">Picture Pakistan in the autumn of 2011. Dinner is early, the remote is guarded, and everyone in the house is waiting for the same thing: the next episode of <em>Humsafar</em>. Nobody called it a “content strategy.” It was just a story people could not stop talking about.</p>
+<p>Now fast-forward to Friday, 4 December 2026. A Pakistani series lands on Netflix as a Netflix Original, a first for the country. The question for this blog is simple: how did we get from one to the other, and what did we gain and lose on the way?</p>
+
+<h2>The love story that stopped a <span class="em">nation</span></h2>
+<p><em>Humsafar</em> is based on Farhat Ishtiaq’s novel, was directed by Sarmad Sultan Khoosat, and first aired on Hum TV on 24 September 2011. It follows Asher and Khirad, two people pushed into an arranged marriage by circumstances, who slowly, painfully, fall in love.</p>
+<p>It was not flashy. An Indian review described it as a gradual build-up of emotion, not the kind of romance where eyes meet and the wind blows. That patience is exactly why it worked.</p>
+<p>It also made stars. Fawad Khan and Mahira Khan became household names, and Fawad took home Best Actor at the 2012 Lux Style Awards for the role. The serial is widely described as the highest-rated in Pakistan’s TV history, and critics began calling the era a golden age of Pakistani television.</p>
+
+<div class="pull">A story told in Urdu, on a TV budget, found out it could travel.</div>
+
+<h2>When the border <span class="em">opened</span></h2>
+<p>In October 2014, <em>Humsafar</em> premiered in India on Zindagi, the country’s first premium Hindi entertainment channel. Indian viewers took to it quickly. Mahira made her India debut through the show, and fans fell for her almost instantly. Both leads later landed major roles in Hindi films.</p>
+<p>It was a rare moment in South Asian culture: a Pakistani drama winning hearts across the border because the emotions were universal. Nobody needed a translator for the feeling of waiting for someone to love you back.</p>
+
+<div class="film dv" aria-hidden="true"></div>
+
+<h2>Fifteen years, one <span class="em">timeline</span></h2>
+<ol class="tl">
+  <li style="--c:var(--saffron)"><div class="yr">2011</div><p>Humsafar starts on Hum TV on 24 September, with Farhat Ishtiaq’s writing and Sarmad Khoosat’s direction.</p></li>
+  <li style="--c:var(--jade)"><div class="yr">2012</div><p>Fawad Khan wins Best Actor at the Lux Style Awards. The serial becomes a national benchmark.</p></li>
+  <li style="--c:var(--saffron)"><div class="yr">2014</div><p>Humsafar airs in India on Zindagi. Mahira Khan’s Indian fan base is born, and Pakistani dramas top Indian charts that year.</p></li>
+  <li style="--c:var(--rose)"><div class="yr">2025</div><p>Netflix announces its first Pakistani original, adapted from Farhat Ishtiaq’s novel Jo Bachay Hain Sang Samait Lo.</p></li>
+  <li style="--c:var(--rose)"><div class="yr">2026</div><p>On 4 December, the series premieres worldwide. Within three days it enters Netflix’s top 10 and tops the Trending Now list in Pakistan.</p></li>
+</ol>
+
+<h2>The same hands, a <span class="em">bigger stage</span></h2>
+<p>Here is the part that makes this story feel like a full circle. The new Netflix series has deep roots in the old one:</p>
+<div class="thread">
+  <div style="--c:var(--saffron)"><b>The writer</b><p>Farhat Ishtiaq wrote Humsafar and also adapted her own Urdu novel for the Netflix series.</p></div>
+  <div style="--c:var(--jade)"><b>The faces</b><p>Fawad Khan and Mahira Khan, the Humsafar pair, reunite. They are joined by Sanam Saeed, Hania Aamir and Ahad Raza Mir.</p></div>
+  <div style="--c:var(--rose)"><b>The producer</b><p>Momina Duraid, whose name is attached to Humsafar, is behind the Netflix project as well.</p></div>
+</div>
+<p>The series, internationally titled <em>All the Love Our Hearts Carry</em>, is Netflix’s first Urdu-language series. It spans three generations and six love stories across Pakistan and Europe.</p>
+
+<h2>Then versus <span class="em">now</span></h2>
+<div class="vs"><table>
+<tr><th></th><th class="a">Humsafar (2011)</th><th class="b">Netflix original (2026)</th></tr>
+<tr><td>Where</td><td>A TV channel, at a fixed weekly time</td><td>A streaming platform, available worldwide at once</td></tr>
+<tr><td>Scale</td><td>One couple, one family</td><td>Three generations, six love stories, two continents</td></tr>
+<tr><td>Reach</td><td>Pakistan first, India three years later</td><td>Global from day one</td></tr>
+<tr><td>Who decided</td><td>A foreign channel chose to import it</td><td>Netflix commissioned it itself</td></tr>
+<tr><td>Conversation</td><td>Living rooms and the next day’s office chat</td><td>Social media, top 10 charts and global reviews</td></tr>
+</table></div>
+
+<h2>The numbers behind the <span class="em">moment</span></h2>
+<div class="stats">
+  <div class="stat" style="--c:var(--jade)"><div class="n">3 days</div><p>Time it took the series to enter Netflix’s top 10 after release.</p></div>
+  <div class="stat" style="--c:var(--saffron)"><div class="n">52%</div><p>Share of Netflix’s original TV season releases in 2025 that were non-English, the first time they were a majority.</p></div>
+  <div class="stat" style="--c:var(--rose)"><div class="n">1st</div><p>Pakistani series commissioned as a Netflix Original.</p></div>
+</div>
+<p>The second number matters most. Netflix is not doing Pakistan a favour. The platform’s growth increasingly comes from local-language stories, and Pakistan finally has a seat at that table.</p>
+
+<div class="pull">This time, Pakistan isn’t waiting to be imported. It is being commissioned.</div>
+
+<h2>The plot twist nobody <span class="em">wanted</span></h2>
+<p>In 2014, an Indian channel embraced a Pakistani drama. In 2026, things look very different. The Netflix series was reportedly removed from the platform’s India slate, days after the Indian government reminded Netflix of its May 2025 advisory against Pakistani-origin content. Neither Netflix nor India’s ministry has publicly confirmed this.</p>
+<p>Pakistan’s telecom regulator, the PTA, responded by asking Netflix to place reciprocal restrictions on Indian-origin content available in Pakistan. So while the technology has moved from television towers to streaming servers, the politics around Pakistani entertainment has barely moved at all.</p>
+
+<h2>Not everyone <span class="em">swooned</span></h2>
+<p>Reception has been mixed, which is honest and healthy for a landmark release. Some viewers pointed to a convoluted family tree, questions about filming locations, and technical issues. Others praised it as a moving story about the wounds we carry from one relationship to the next and pass down without noticing. Alongside the criticism there is real pride, and both can be true at once.</p>
+
+<h2>My <span class="em">verdict</span></h2>
+<p><em>Humsafar</em> proved that Pakistani stories can cross borders. The Netflix original proves they can cross platforms, continents and languages, and that a global company is willing to bet money on them. The bigger test is what comes next. If this series does well, the door opens for thrillers, comedies, crime dramas and stories that are not romances.</p>
+<p>The journey from Hum TV to Netflix took fifteen years. If Pakistani storytellers keep the patience of <em>Humsafar</em> and add the ambition of Netflix, the next fifteen could be far more interesting.</p>
+
+<div class="film dv" aria-hidden="true"></div>
+
+<div class="note sources">
+<b>Sources</b><br>
+Dawn (<a href="https://www.dawn.com/news/1137915">Humsafar on Zindagi</a>, <a href="https://dawn.com/news/1143747/after-fawad-india-goes-gaga-over-mahira">India and Mahira</a>, <a href="https://dawn.com/news/2048901/pakistans-first-netflix-original-premieres-as-row-with-india-rages">Netflix premiere</a>) · The Express Tribune (<a href="https://tribune.com.pk/story/2642677/pakistans-netflix-debut-could-open-the-door-to-more-ambitious-storytelling">Netflix debut</a>, <a href="https://tribune.com.pk/story/811601/how-pakistani-dramas-ruled-indian-tv-in-2014">dramas in India</a>) · <a href="https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/">Global Voices</a> · <a href="https://dunyanews.tv/en/Entertainment/986903-pakistans-first-netflix-original-series-enters-global-platforms-top-">Dunya News</a> · <a href="https://www.khaleejtimes.com/entertainment/jo-bache-hain-sang-samit-low-review-moving-story-generational-trauma">Khaleej Times</a> · <a href="https://en.wikipedia.org/wiki/Humsafar">Wikipedia: Humsafar</a>. Facts reflect reporting available as of 7 December 2026 and may change.
+</div>
+</main>
+
+<footer>
+  <strong>Moiz Ahmed Jamali</strong><br>
+  &copy; 2026 Moiz Ahmed Jamali. All rights reserved.<br>
+  Original writing and design. Please do not copy or republish without permission.
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function p(){var h=document.documentElement.scrollHeight-window.innerHeight;bar.style.width=(h>0?Math.min(100,window.scrollY/h*100):0)+'%'}
+  window.addEventListener('scroll',p,{passive:true});p();
+})();
+</script>
+</body>
+</html>
